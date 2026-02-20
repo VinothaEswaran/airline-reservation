@@ -16,7 +16,7 @@ It is designed following standard backend best practices with clear separation o
 - Maven
 - H2 Database
 - REST APIs
-- 
+  
 ## Architecture
 
 The application follows a layered architecture:
@@ -24,7 +24,7 @@ The application follows a layered architecture:
 - Service – Contains business logic
 - Repository – Handles database operations
 - Entity – Represents database tables
-- 
+ 
 ## Features
 
 - Create and view flights
@@ -32,6 +32,4 @@ The application follows a layered architecture:
 - RESTful API design
 - In-memory H2 database for development
 - Clean and maintainable project structure
-
-## Project Structure
 
